@@ -1,0 +1,22 @@
+# 虚拟环境
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# 真实配置与凭据（绝对不要提交）
+学习通刷课.ini
+config.ini
+cookies.txt
+cache.json
+.env
+
+# 运行产物
+*.log
+*.bak
+*.bak[0-9]
+
+# 编辑器
+.idea/
+.vscode/
+.DS_Store
