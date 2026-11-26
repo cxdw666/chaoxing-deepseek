@@ -100,6 +100,8 @@ python main.py -c 学习通刷课.ini
 
 ## 已知情况
 
+- **示例配置默认 `submit=false`**：只答题、不提交（答案会存下来供你检查）。要自动提交改成 `submit=true`，并留意 `cover_rate`（覆盖率阈值）。
+
 - **图片题不处理**：`api/answer.py` 没有 vision 分支，题干带图的题在脚本眼里是空题面。deepseek-flash 本身支持图片输入，接上需要改提示词组装逻辑。
 - **微课/视频是按"时长/倍速"真实消耗时间的**，`speed` 最大 2；`jobs` 决定章节并发。
 - **章节检测默认 `work_max_retries = 1`**（提交→学正解→重交一次）。只允许作答一次的课程请把 `work_redo_enabled` 改成 `false`。
